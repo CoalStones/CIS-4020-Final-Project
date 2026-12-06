@@ -48,7 +48,7 @@ All random values use `RANDOM_SEED = 42`, so results are reproducible.
 | 5. Feature engineering | BMI categories and day-count bands; group-based train/test split so identical rows never appear in both sets |
 | 6. Modeling | Baselines, per-group models, logistic regression, decision trees (5-fold grouped cross-validation) |
 | 7. Evaluation | Test-set results, confusion matrix, feature importance vs. chi-square |
-| 9. Reflection | Limitations, ethics, future work |
+| 8. Reflection | Limitations, ethics, future work |
 
 ## Results
 
@@ -71,4 +71,7 @@ The model is suitable for flagging people for screening, not for diagnosis.
 
 ## Authors
 
-- _[team member names]_
+Cameron Schulz
+Cole Dickson
+Jayden Revelpulle
+Sukhman Dhaliwal
